@@ -6,7 +6,7 @@ To set a variable, use the command `<variable> <value>`.
 
 * [[Actions (actions.c)]]
 * [[Autosave (autosave.c)]]
-* [[Calendar (cal.c]]
+* [[Calendar (cal.c]])
 * [[Macros (cli_macro.c)]]
 * [[Clipboard (clipboard.c)]]
 * [[Event control (evilloop.c)]]

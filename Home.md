@@ -7,6 +7,7 @@ You can use Tines as a straight outliner, editing individual files in OPML, hnb 
 A more powerful way to use Tines is to keep all your working outlines, project notes, and calendar entries in a single file. If you do not specify a file name when starting Tines, it uses .hnb (soon to be .tines).
 
 * [[Quick Start]]
+* [[Using Tines]]
 * [[Developer Info]]
 
 ## Roadmap

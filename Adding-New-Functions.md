@@ -59,16 +59,13 @@ Returns a completion of the given command line.
 
 By default, the CLI outputs to standard output. When embedding it in another application, this may not be desired behavior. `libcli` includes several function pointers for changing the CLI output.
 
-            cli_outfun can be assigned a void functino that takes a string as parameter
-            cli_width should be assigned the width in characters of the output device
-            cli_precmd can be assigned a void function taking the commandline as a parameter to be executed before each command
-            cli_postcmd can be assigned a void function taking the commandline as a parameter to be executed after each command
+* `cli_outfun`: a void function, taking an output string as its only parameter.
+* `cli_width`: an integer, defining the width in characters of the output device. (Default: **40**)
+* `cli_precmd`: (optional) a void function, taking the command line as a parameter to be executed before each command.
+* `cli_postcmd`: (optional) a void function, taking the command line as a parameter to be executed after each command.
 
 ## History
-            libcli also provides a simple history facility
-            if you call cli_history_add("commandline"); for every function you execute,
-            char *cli_historyprev();
-            and
-            char *cli_historynext();
-            will allow you to page back and forward in the history
+`libcli` also provides a simple history facility. If you call `cli_history_add("commandline");` for every function you execute, the following commands page back and forward through the history.
 
+    char *cli_historyprev();
+    char *cli_historynext();

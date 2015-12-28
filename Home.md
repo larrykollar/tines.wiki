@@ -13,8 +13,7 @@ A more powerful way to use Tines is to keep all your working outlines, project n
 
 When I started listing all the updates I wanted from hnb
 after fixing the 64-bit issue, I realized I'd need a more
-organized approach. Forking a dead project isn't a big
-deal, and maybe I'll get a little help.
+organized approach. Maybe I'll get a little help.
 
 These items are in no particular order or priority. If you
 want to pick one up and do it, no matter where it is in
@@ -22,9 +21,9 @@ the roadmap, that would be great. (I would particularly like
 to have UTF-8 support as soon as possible, but I'm not sure
 my coding skills are up to the job right now.)
 
-**1.9.19alpha (YOU ARE HERE)**: The fork from hnb 1.9.18pre7.
-This version runs on 64-bit computers and fixes a minor
-bug that caused other outliners to reject hnb's OPML export.
+**1.9.19alpha (YOU ARE HERE)**:
+The fork from hnb 1.9.18pre7.
+This version runs on 64-bit computers and fixes a minor bug that caused other outliners to reject hnb's OPML export. It also sports updated menus and a barge-load of documentation updates. There may be a segfault or two still lurking in lesser-used corners of the program. Reports are welcome, patches are cherished. 
 
 **1.9.19 - 2.0**:
 * finish renaming (.hnb to .tines, for example)

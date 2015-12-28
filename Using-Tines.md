@@ -1,0 +1,56 @@
+# Using Tines
+
+This is a brief introduction. For details, see the Tines manual.
+
+## Moving Around
+
+* To move among entries in the same level, press the up and down arrow keys.
+* To move to the parent entry, press the left arrow key.
+* To move to the child entries, press the right arrow key. If no child entry exists, Tines creates one.
+* To move to the top of the file, press **Home**.
+* To move to the bottom of the file, press **End**.
+* To move quickly through an expanded file, press the **PageUp** and **PageDown** keys.
+
+## Creating New Entries
+
+* To create an entry below the current entry (in the same level), press the **Insert** or **^O** (Ctrl+O) key.
+* To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key.
+* To create an child entry if none exist, press the right arrow key.
+
+To delete an entry, press **Del**. If the entry has child entries, Tines prompts for confirmation before deleting.
+
+## Editing Entries
+
+To make the current entry a to-do item, press **^T** (Ctrl+T). Press **^T** again to revert the entry to a normal item.
+
+To check a to-do item, press **^D** (Ctrl+D). Press **^D** again to remove the check.
+
+Press **Return** to edit the contents of the current entry.
+* Use the arrow keys to move around within the entry (unless the entry was just created by a right-arrow press, which deletes the entry).
+* **^A** (Ctrl+A) moves to the beginning of the entry; **^E** (Ctrl+E) moves to the end.
+* To finish editing, press **Return**.
+* To cancel your edits, press **ESC**.
+
+## Using the Menus
+
+In navigation mode (that is, while not editing an entry), press **ESC** to display the menus.
+* To change menus, press the left and right arrows.
+* To navigate within a menu, press the up and down arrows.
+* To execute the selected menu item, press **Return**.
+* To cancel menu selection, press **ESC**.
+
+## Saving and Quitting
+
+Press **F2** to save your file.
+
+Press **^Q** (Ctrl+Q) to quit. Tines asks if you want to save your changes before quitting. You can press **ESC** to not quit.
+
+## Importing and Exporting
+
+To import a file at the current location, press **^L** (Ctrl+L).
+* Tines first prompts for the file type. Choices are hnb, OPML, and ASCII (tab-indented text). Press **ESC** to cancel the import.
+* Tines then prompts for the file location. Enter the path and file name.
+
+To export the entire tree, press **^E** (Ctrl+E).
+* Tines first prompts for the file type. Choices are OPML, HTML, HTML+CSS, PostScript, and ASCII (tab-indented text). Press **ESC** to cancel the export.
+* Tines then prompts for the file location. Enter the path and file name.

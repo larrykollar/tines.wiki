@@ -4,7 +4,10 @@ This is a brief introduction. For details, see the Tines manual.
 
 ## Moving Around
 
-* To move among entries in the same level, press the up and down arrow keys.
+* To move up and down, press the up and down arrow keys.  
+**Note**: If you want to restore the hnb functionality where moving up and down only worked within the current level, edit the `.hnbrc` file. Locate the following lines and change the `1` to `0` on each line:  
+    `forced_up 1`  
+    `forced_down 1`
 * To move to the parent entry, press the left arrow key.
 * To move to the child entries, press the right arrow key. If no child entry exists, Tines creates one.
 * To move to the top of the file, press **Home**.
@@ -14,7 +17,7 @@ This is a brief introduction. For details, see the Tines manual.
 ## Creating New Entries
 
 * To create an entry below the current entry (in the same level), press the **Insert** or **^O** (Ctrl+O) key.
-* To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key.
+* To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key. (**works only with the new `.hnbrc` file**)
 * To create an child entry if none exist, press the right arrow key.
 
 To delete an entry, press **Del**. If the entry has child entries, Tines prompts for confirmation before deleting.

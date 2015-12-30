@@ -6,7 +6,7 @@ Tines runs in a shell. Open a Terminal window (Command on Windows), or a new tab
 
 If you have used _hnb_, just run Tines instead. If you have `.hnb` and `.hnbrc` files in your home directory, Tines opens them and you can just continue working like always. You should consider importing the new default `.hnb` file, though; it has an updated manual and several examples of the planner functionality.
 
-You should consider replacing your `.hnbrc` file, though. The new one provides new functionality such as a Planner menu and a way to insert a new entry _above_ your current point. You can try it out without overwriting your current `.hnbrc` file:
+You should consider replacing your `.hnbrc` file, as well. The new one provides new functionality such as a Planner menu and a way to insert a new entry _above_ your current point. You can try it out without overwriting your current `.hnbrc` file:
 
     tines -rc /path/to/tines/doc/hnbrc
 

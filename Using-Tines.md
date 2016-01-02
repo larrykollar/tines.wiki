@@ -34,6 +34,14 @@ Press **Return** to edit the contents of the current entry.
 * To finish editing, press **Return**.
 * To cancel your edits, press **ESC**.
 
+## Moving (Relocating) Entries
+
+* To move an entry up or down, use **Shift+up** or **Shift+down**. (This may not work on all systems.)
+* To demote the current entry (and all following entries in the same level), press **>**.
+* To promote the current entry, press **\<**.
+* To cut the current entry, press **^X** (Ctrl+X) to cut the entry. To paste below the current entry, press **^V** (Ctrl+V). You can also use **^C** (Ctrl+C) to copy an entry.
+* To move an entry to an arbitrary place in the tree, press **^G** (Ctrl+G) to enter Grab mode. Use the arrow keys to move the current entry where you want it, then press **Return** (or **ESC** to cancel the move).
+
 ## Using the Menus
 
 In navigation mode (that is, while not editing an entry), press **ESC** to display the menus.

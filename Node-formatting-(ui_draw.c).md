@@ -29,3 +29,14 @@ Example: `[ ]`
 * bullet_todo_leaf_done \<string>  
 The format for checked to-do entries with no sub-entries.  
 Example: `[X]`
+
+New in 1.9.20:
+* bullet_textleaf \<string>
+The format for text entries with no sub-entries.  
+Example: `t *`
+* bullet_textparent \<string>
+The format for text entries with collapsed sub-entries.  
+Example: `t +`
+* bullet_textleaf \<string>
+The format for text entries with expanded sub-entries.  
+Example: `t -`

@@ -30,6 +30,8 @@ Sorts the siblings of the currently selected node:
 Toggles the visibility and usage of the checkbox for the current entry.
 * toggle_done  
 Toggles the checkbox for the currently active entry, if the entry has a checkbox.
+* toggle_text (1.9.20+)
+Toggles the "text" marker for the currently active entry.
 * bind \<key> \<action> [parameter]  
 Binds the action to the specified key.  
 Use the virtual key `..` to bind subsequent actions; this allows binding multiple actions to a single keystroke.

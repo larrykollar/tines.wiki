@@ -22,12 +22,20 @@ the roadmap, that would be great. (I would particularly like
 to have UTF-8 support as soon as possible, but I'm not sure
 my coding skills are up to the job right now.)
 
-**1.9.19alpha (YOU ARE HERE)**:
+**1.9.20 (YOU ARE HERE)**:
 The fork from hnb 1.9.18pre7.
-This version runs on 64-bit computers and fixes a minor bug that caused other outliners to reject hnb's OPML export. It also sports updated menus and a barge-load of documentation updates. There may be a segfault or two still lurking in lesser-used corners of the program. Reports are welcome, patches are cherished. 
+This version runs on 64-bit computers and fixes a minor bug that caused other outliners to reject hnb's OPML export. It also sports the following updates over _hnb_:
+* Updated menus
+* A barge-load of documentation updates
+* Bugfixes and other features merged from the _lhnb_ project (Issue #1 closed) 
+* Tines now looks for `~/.tines` and `~/.tinesrc` as its default data and configuration files, respectively. You should consider merging your old data with the new files, as the new files include documentation, the updated menus, and other functionality.
+* New command: `toggle_text` — sets or clears a text marker for the selected entry, mapped to **F3**. Includes string variables for configuring the desired marker. This can be used, for example, to transform text entries to paragraphs and other entries to headings.
+* Behind the scenes changes to prepare for UTF-8 support.
+
+There may be a segfault or two still lurking in lesser-used corners of the program. Reports are welcome, patches are cherished. 
 
 **1.9.19 - 2.0**:
-* finish renaming (.hnb to .tines, for example)
+* finish renaming (.hnb to .tines, for example) (_complete_)
 * import/convert .hnb files
 * rewrite/expand the documentation (mostly complete)
 * Planner menu (_complete_)
@@ -36,13 +44,14 @@ This version runs on 64-bit computers and fixes a minor bug that caused other ou
 * new command: `insert_above` (insert new node above current) (we have a working substitute for now, using key bindings - use **Ctrl-B** to insert above)
 * new command: `sleep` (put the process in the background)
 * move tutorial.inc, etc. into /usr/local/share/tines
-* new attributes (mapped to OPML "type" attribute for import/export)
+* new "text" type to mark paragraphs (_complete_)
+* UTF-8 friendly
+* improved OPML support (preserving \<head> elements, map _hnb_ attributes to OPML type attribute)
 
 **2.0 - 3.0**:
 * autoconf
 * code cleanup
 * replace XML code with xmllib
-* UTF-8 friendly
 * use OPML as the default file format, maintaining hnb as a legacy format
 * use XSLT as basis for all export activity
 

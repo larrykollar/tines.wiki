@@ -40,7 +40,7 @@ There may be a segfault or two still lurking in lesser-used corners of the progr
 * rewrite/expand the documentation (mostly complete)
 * Planner menu (_complete_)
 * automated test suite (using libcli)
-* new command: `export_branch` (export from the selected node instead of the entire tree)
+* new command: `export_branch` (current export already does this, can add function in the menus)
 * new command: `insert_above` (insert new node above current) (we have a working substitute for now, using key bindings - use **Ctrl-B** to insert above)
 * new command: `sleep` (put the process in the background)
 * move tutorial.inc, etc. into /usr/local/share/tines

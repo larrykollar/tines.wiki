@@ -1,7 +1,7 @@
 ## Actions (actions.c)
 
-* system  
-Opens a shell.
+* system
+Opens a shell and executes the contents of the current entry as a shell command.
 * action  
 Executes an external shell according to node content. It first checks the direct children, then the current node.  
 If it contains an http:// URL, the command described in `web_command` is executed.  

@@ -5,7 +5,10 @@ This is a brief introduction. For details, see the Tines manual.
 ## Moving Around
 
 * To move up and down, press the up and down arrow keys.  
-**Note**: If you want to restore the hnb functionality where moving up and down only worked within the current level, edit the `.hnbrc` file. Locate the following lines and change the `1` to `0` on each line:  
+**Note**: If you want to restore the _hnb_ functionality
+where moving up and down only works within the current level,
+edit the `.tinesrc` file.
+Locate the following lines and change the `1` to `0` on each line:  
     `forced_up 1`  
     `forced_down 1`
 * To move to the parent entry, press the left arrow key.
@@ -17,12 +20,15 @@ This is a brief introduction. For details, see the Tines manual.
 ## Creating New Entries
 
 * To create an entry below the current entry (in the same level), press the **Insert** or **^O** (Ctrl+O) key.
-* To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key. (**works only with the new `.hnbrc` file**)
+* To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key. (**works only with the new `.tinesrc` file**)
 * To create an child entry if none exist, press the right arrow key.
 
 To delete an entry, press **Del**. If the entry has child entries, Tines prompts for confirmation before deleting.
 
 ## Editing Entries
+
+To mark the current entry as a text entry, press **F3**.
+Press **F3** again to revert the entry to a normal item.
 
 To make the current entry a to-do item, press **^T** (Ctrl+T). Press **^T** again to revert the entry to a normal item.
 
@@ -30,7 +36,7 @@ To check a to-do item, press **^D** (Ctrl+D). Press **^D** again to remove the c
 
 Press **Return** to edit the contents of the current entry.
 * Use the arrow keys to move around within the entry (unless the entry was just created by a right-arrow press, which deletes the entry).
-* **^A** (Ctrl+A) moves to the beginning of the entry; **^E** (Ctrl+E) moves to the end.
+* **^A** (Ctrl+A) or **Home** moves to the beginning of the entry; **^E** (Ctrl+E) or **End** moves to the end.
 * To finish editing, press **Return**.
 * To cancel your edits, press **ESC**.
 

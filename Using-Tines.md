@@ -36,7 +36,7 @@ To check a to-do item, press **^D** (Ctrl+D). Press **^D** again to remove the c
 
 Press **Return** to edit the contents of the current entry.
 * Use the arrow keys to move around within the entry (unless the entry was just created by a right-arrow press, which deletes the entry).
-* **^A** (Ctrl+A) or **Home** moves to the beginning of the entry; **^E** (Ctrl+E) or **End** moves to the end.
+* **^A** (Ctrl+A) or **Home** moves to the beginning of the entry; **^E** (Ctrl+E) or **End** moves to the end. **^W** (Ctrl+W) moves forward one word, and **^B** (Ctrl+B) moves back one wor.d
 * To finish editing, press **Return**.
 * To cancel your edits, press **ESC**.
 

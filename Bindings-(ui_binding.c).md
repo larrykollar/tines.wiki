@@ -4,7 +4,7 @@ Editing bindings and contexts.
 
 ## Commands
 
-* bind <key> <action>
+* bind <key> <action>  
 Creates a keybinding in the current context.
 The virtual key `..` adds actions to the last-defined key,
 allowing a single key to perform multiple actions.
@@ -88,7 +88,7 @@ You can define up to a total of 16.
 The primary context for navigating through the tree.
 * confirm  
 Used for confirming a user action (such as deleting).
-* nodeedit
+* nodeedit  
 Used for editing a node.
-* lineedit
+* lineedit  
 Not currently used.

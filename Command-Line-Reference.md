@@ -29,6 +29,7 @@ To set a variable, use the command `<variable> <value>`.
 * [[Statistics (statcmd.c)]]
 * [[Current state (state.c)]]
 * [[Tree (tree_misc.c)]]
+* [[Bindings (ui_binding.c)]]
 * [[CLI Commands (ui_cli.c, libcli/cli.c)]]
 * [[Node formatting (ui_draw.c)]]
 * [[Node editor (ui_edit.c)]]

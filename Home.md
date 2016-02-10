@@ -9,6 +9,7 @@ A more powerful way to use Tines is to keep all your working outlines, project n
 * [[Quick Start]]
 * [[Using Tines]]
 * [[Developer Info]]
+* [[Known Bugs]]
 
 ## Roadmap
 

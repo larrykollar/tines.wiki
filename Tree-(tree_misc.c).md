@@ -1,8 +1,8 @@
 ## Tree (tree_misc.c)
 
-* movenode \<up|left|right|down>  
+* movenode &lt;up|left|right|down>  
 Reposition the current node.
-* go \<up|down|left|right|recurse|backrecurse|root|top|bottom>  
+* go &lt;up|down|left|right|recurse|backrecurse|root|top|bottom>  
 Changes the current position in the tree:
   * up/down: moves up or down in the current level.
   * left: moves to the parent node.
@@ -32,13 +32,13 @@ Toggles the visibility and usage of the checkbox for the current entry.
 Toggles the checkbox for the currently active entry, if the entry has a checkbox.
 * toggle_text (1.9.20+)  
 Toggles the "text" marker for the currently active entry.
-* bind \<key> \<action> [parameter]  
+* bind &lt;key> &lt;action> [parameter]  
 Binds the action to the specified key.  
 Use the virtual key `..` to bind subsequent actions; this allows binding multiple actions to a single keystroke.
 The virtual key `any` indicates any unbound keys. This can be used to produce an error message using `bind any unbound`.
 * unbound  
 Outputs a message, indicating that the pressed key is not bound in the current context.
-* context <context>  
+* context &lt;context>  
 Changes the current context.  
 Predefined contexts include 'main', 'lineedit', 'nodeedit', and 'confirm'. You can define other contexts as needed.
 * backspace  
@@ -79,8 +79,9 @@ Cancels editing of the node.
 Outputs the possible completions of the entered command or variable.
 * confirm  
 Confirms the question posed, (used in dialogs asking for the users' consent).
-* ignore
-* join    
+* ignore  
+Does nothing. This is an alternative way to handle unbound keys: `bind any ignore` would silently ignore an undefined keypress.
+* join  
 Joins the currently edited node with the following sibling.
 * split  
 Splits the currently edited node at the cursor location.

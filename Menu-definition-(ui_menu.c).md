@@ -1,7 +1,7 @@
 ## Menu definition (ui_menu.c)
 
-* menu \<menu> \<text> \<cmd>  
+* menu &lt;menu> &lt;text> &lt;cmd>  
 Defines a menu entry.
-  * \<menu> specifies the menu name.
-  * \<text> specifies the entry text.
-  * \<cmd> specifies the associated command or macro.
+  * &lt;menu> specifies the menu name.
+  * &lt;text> specifies the entry text.
+  * &lt;cmd> specifies the associated command or macro.

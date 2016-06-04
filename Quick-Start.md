@@ -10,7 +10,7 @@ Otherwise, enter the path to the program
 
 ## For Former `hnb` Users
 
-If you have used _hnb_, just run Tines instead.
+If you are familiar with _hnb_, just run Tines instead.
 You can import your old `.hnb` file
 into the new default .tines file, and delete the old _hnb_ documentation.
 

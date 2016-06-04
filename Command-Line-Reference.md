@@ -25,6 +25,7 @@ To set a variable, use the command `<variable> <value>`.
 * [[Prefs (prefs.c)]]
 * [[Queries (query.c)]]
 * [[Search (search.c)]]
+* [[Signalling (sigs.c)]]
 * [[Spellcheck (spell.c)]]
 * [[Statistics (statcmd.c)]]
 * [[Current state (state.c)]]

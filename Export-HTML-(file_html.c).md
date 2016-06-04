@@ -1,6 +1,6 @@
 ## Export HTML (file_html.c)
 
-* export_html \<filename>  
+* export_html &lt;filename>  
 Exports the tree as basic HTML.
-* export_htmlcss \<filename>  
+* export_htmlcss &lt;filename>  
 Exports the tree as HTML with embedded CSS.

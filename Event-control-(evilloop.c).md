@@ -1,7 +1,7 @@
 ## Event control (evilloop.c)
 
 * quit, q  
-Quits tines without prompting to save.
+Quits Tines without prompting to save.
 * forced_up (integer)  
 If true, attempting to move beyond the first sibling moves to the parent entry.
 * forced_down (integer)  

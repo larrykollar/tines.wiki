@@ -42,9 +42,9 @@ Press **Return** to edit the contents of the current entry.
 
 ## Moving (Relocating) Entries
 
-* To move an entry up or down, use **Shift+up** or **Shift+down**. (This may not work on all systems.)
+* To move an entry up or down, use **Shift+up** or **Shift+down**. (This may not work with all keyboards.)
 * To demote the current entry (and all following entries in the same level), press **>**.
-* To promote the current entry, press **\<**.
+* To promote the current entry, press **&lt;**.
 * To cut the current entry, press **^X** (Ctrl+X) to cut the entry. To paste below the current entry, press **^V** (Ctrl+V). You can also use **^C** (Ctrl+C) to copy an entry.
 * To move an entry to an arbitrary place in the tree, press **^G** (Ctrl+G) to enter Grab mode. Use the arrow keys to move the current entry where you want it, then press **Return** (or **ESC** to cancel the move).
 
@@ -70,4 +70,8 @@ To import a file at the current location, press **^L** (Ctrl+L).
 
 To export the entire tree, press **^E** (Ctrl+E).
 * Tines first prompts for the file type. Choices are OPML, HTML, HTML+CSS, PostScript, and ASCII (tab-indented text). Press **ESC** to cancel the export.
+* Tines then prompts for the file location. Enter the path and file name.
+
+To export the current entry and its subentries to a markup format, select **Export->XSLT** from the File menu (Tines 1.10 and later). This requires Tines to be properly installed and the `xsltproc` utility to be available on your system.
+* Tines prompts for the file type. Current choices are Groff -ms and Markdown. Press **ESC** to cancel the export.
 * Tines then prompts for the file location. Enter the path and file name.

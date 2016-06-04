@@ -1,6 +1,6 @@
 ## Actions (actions.c)
 
-* system
+* system  
 Opens a shell and executes the contents of the current entry as a shell command.
 * action  
 Executes an external shell according to node content. It first checks the direct children, then the current node.  

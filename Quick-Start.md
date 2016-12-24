@@ -12,7 +12,7 @@ Otherwise, enter the path to the program
 
 If you are familiar with _hnb_, just run Tines instead.
 You can import your old `.hnb` file
-into the new default .tines file, and delete the old _hnb_ documentation.
+into the new default `.tines` file, and delete the old `.hnb` file.
 
 If you've modified your `.hnbrc` file, consider merging your edits
 into the new `.tinesrc` file.
@@ -29,7 +29,7 @@ To edit a generic XML file:
 
     tines -x file.xml
 
-To edit a text file (this works with .tinesrc, by the way):
+To edit a text file (this works with `.tinesrc`, by the way):
 
     tines -a file.txt
 

@@ -36,7 +36,7 @@ To check a to-do item, press **^D** (Ctrl+D). Press **^D** again to remove the c
 
 Press **Return** to edit the contents of the current entry.
 * Use the arrow keys to move around within the entry (unless the entry was just created by a right-arrow press, which deletes the entry).
-* **^A** (Ctrl+A) or **Home** moves to the beginning of the entry; **^E** (Ctrl+E) or **End** moves to the end. **^W** (Ctrl+W) moves forward one word, and **^B** (Ctrl+B) moves back one wor.d
+* **^A** (Ctrl+A) or **Home** moves to the beginning of the entry; **^E** (Ctrl+E) or **End** moves to the end. **^W** (Ctrl+W) moves forward one word, and **^B** (Ctrl+B) moves back one word.
 * To finish editing, press **Return**.
 * To cancel your edits, press **ESC**.
 
@@ -73,5 +73,5 @@ To export the entire tree, press **^E** (Ctrl+E).
 * Tines then prompts for the file location. Enter the path and file name.
 
 To export the current entry and its subentries to a markup format, select **Export->XSLT** from the File menu (Tines 1.10 and later). This requires Tines to be properly installed and the `xsltproc` utility to be available on your system.
-* Tines prompts for the file type. Current choices are Groff -ms and Markdown. Press **ESC** to cancel the export.
+* Tines prompts for the file type. Current choices are `groff -ms` and Markdown. Press **ESC** to cancel the export.
 * Tines then prompts for the file location. Enter the path and file name.

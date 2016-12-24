@@ -1,7 +1,7 @@
 **1.10**
 Bug fixes (including several I introduced while trying to clean things up) and lots of new features:
 * Bug fix: Tines (and _hnb_ before it) would not open files specified on the command line that contained spaces.
-* Import and export commands now use glob() to expand tilde (e.g. ~/Dropbox/shared.opml).
+* Import and export commands now use `glob()` to expand tilde (e.g. ~/Dropbox/shared.opml).
 * `?` displays help strings for each command now.
 * All help strings have been completed and cleaned up.
 * New command: `stop` (suspends Tines and returns to shell). The default rc file remapped **Ctrl-Z** to suspend Tines.
@@ -14,7 +14,7 @@ Bug fixes (including several I introduced while trying to clean things up) and l
 
 **1.9.21**:
 
-* Replaced option handling with getopt_long().
+* Replaced option handling with `getopt_long()`.
 This requires a slight change in the command-line options:
   * To specify a config file, use **--rc=**_file_ instead of **-rc** _file_
   * To specify the interface, use **--ui=**_type_ instead of **-ui** _type_
@@ -22,7 +22,9 @@ This requires a slight change in the command-line options:
 * Fixed the "can't quit" issue in CLI mode.
 * Added EOF detection to CLI mode.
 * Tiny first steps toward making the code more robust.
-* New `nodeedit` key bindings in `.tinesrc`: **^W** (Ctrl+W) to move forward one word, and **^B** (Ctrl+B) to move back one word.**1.9.20**:
+* New `nodeedit` key bindings in `.tinesrc`: **^W** (Ctrl+W) to move forward one word, and **^B** (Ctrl+B) to move back one word.
+
+**1.9.20**:
 This version sports the following updates over _hnb_:
 * Updated menus
 * A barge-load of documentation updates

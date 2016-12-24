@@ -22,12 +22,13 @@ Can be used to bind a key you want silently ignored.
 Confirms the action.
 
 * context &lt;name>  
-Switches to the named context.
+Switches to the named context, pre-defined or user-defined
+(you can create up to 12 user-defined contexts).
 The predefined contexts are:
   * **main**: The primary context for navigating through the tree.
   * **confirm**: Used for confirming a user action (such as deleting).
   * **nodeedit**: Used for editing a node.
-  * **lineedit**: Not currently used.
+  * **lineedit**: Used for line input (`query` and `commandline` commands).
 
 * command &lt;param>  
 (executed in evilloop.c)
@@ -62,7 +63,7 @@ Moves to the beginning of the entry.
 * eol  
 Moves to the end of the entry.
 * skipword  
-Moves to the next word.
+Moves the cursor forward one word.
 * bskipword  
 Moves the cursor back one word.
 

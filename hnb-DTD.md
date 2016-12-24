@@ -4,7 +4,7 @@ The default file format is a simple XML document type. The top-level element is 
 
 Each `<node>` element can have two optional attributes:
 
-* `type` is a text string describing the node type. Currently, Tines supports only the "todo" type.
+* `type` is a text string describing the node type. Currently, Tines supports "todo" and "text" types.
 * `done` is a text string that can take the values "yes" or "no". It is used in conjunction with `type="todo"` to indicate whether the to-do entry is checked or not.
 
 The DTD is embedded in each `hnb` file.
@@ -17,4 +17,4 @@ The DTD is embedded in each `hnb` file.
 	          type CDATA #IMPLIED
 	>]>
 
-In addition, the processing instruction `<?hnb pos="_n_" ?>` stores which entry was selected when the file was last closed.
+In addition, the processing instruction `<?hnb pos="`_n_" ?>` stores which entry was selected when the file was last saved.

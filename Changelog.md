@@ -1,3 +1,9 @@
+**1.10.1**
+* Bug fix: changed `$pid` definition to a string so it can be used in macros
+* Increased menu entry count from 24 to 30
+* Bug fix: improved handling when too many contexts are defined
+* Some RC file cleanup, improved Markdown output
+
 **1.10**
 Bug fixes (including several I introduced while trying to clean things up) and lots of new features:
 * Bug fix: Tines (and _hnb_ before it) would not open files specified on the command line that contained spaces.

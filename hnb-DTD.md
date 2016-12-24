@@ -17,4 +17,4 @@ The DTD is embedded in each `hnb` file.
 	          type CDATA #IMPLIED
 	>]>
 
-In addition, the processing instruction `<?hnb pos="`_n_" ?>` stores which entry was selected when the file was last saved.
+In addition, the processing instruction `<?hnb pos="`_n_`" ?>` stores which entry was selected when the file was last saved.

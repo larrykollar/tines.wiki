@@ -144,19 +144,7 @@ There may be a segfault or two still lurking
 in lesser-used corners of the program.
 Reports are welcome, patches are cherished.
 
-**1.10 (YOU ARE HERE)**
-Bug fixes (including several I introduced while trying to clean things up) and lots of new features:
-* Bug fix: Tines (and _hnb_ before it) would not open files specified on the command line that contained spaces.
-* Import and export commands now use glob() to expand tilde (e.g. ~/Dropbox/shared.opml).
-* `?` displays help strings for each command now. You can get a very rough quick reference by typing the following at a shell prompt: `tines -e '?' show_vars`
-* All help strings have been completed and cleaned up.
-* New command: `stop` (suspends Tines and returns to shell). The default rc file remapped **Ctrl-Z** to suspend Tines.
-* New command: `today`. If you have inserted a yearly calendar (using "Add Year" in the Planner menu), this command locates today's entry and expands all sub-entries to show your daily agenda. You can use this from the shell prompt: `tines -e today 'go right' ls` prints your agenda on stdout.
-* Enhancement to `insert_cal`: The -t option inserts workday hourly entries for each day. The logic was already in the _hnb_ code, but not activated. You can use this to plan your day or track hours worked on projects.
-* New commands: `export_hnb_branch`, `export_opml_branch`, `export_xml_branch` — exports _only_ the selected entry plus all sub-entries. This differs from the original export commands in that those commands export everything in the current level and below (required to save an entire file).
-* New variable: `pid` — contains the process ID for this instance of Tines. This can be used to create temporary files.
-* New feature implemented in `.tinesrc`: "Export->XSLT" — exports the current branch to a temporary file and runs `xsltproc` on it. This release includes XSLT files to transform to `groff -ms` and Markdown formats. (Obviously, this feature requires you to have xmllib and xsltproc installed.)
-* **Primary feature**: "make install" creates a share directory, `/usr/local/share/tines` by default. This directory contains default database and rc files, XSLT files for the "Export->XSLT" feature, and alternate rc files and snippets. If this directory exists and is populated, it pulls default files from here (cut-down versions are still embedded in the executable just in case). Contributed rc and database files will go here as well. (Anyone want to share their translated menus?)
+See the [[Changelog]] for things have have already been changed or fixed.
 
 **1.9.19 - 2.0**:
 * finish renaming (`.hnb` to `.tines`, for example) (_complete_)

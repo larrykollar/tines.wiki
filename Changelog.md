@@ -5,6 +5,7 @@
 * Some RC file cleanup, improved Markdown output
 
 **1.10**
+
 Bug fixes (including several I introduced while trying to clean things up) and lots of new features:
 * Bug fix: Tines (and _hnb_ before it) would not open files specified on the command line that contained spaces.
 * Import and export commands now use `glob()` to expand tilde (e.g. ~/Dropbox/shared.opml).
@@ -31,6 +32,7 @@ This requires a slight change in the command-line options:
 * New `nodeedit` key bindings in `.tinesrc`: **^W** (Ctrl+W) to move forward one word, and **^B** (Ctrl+B) to move back one word.
 
 **1.9.20**:
+
 This version sports the following updates over _hnb_:
 * Updated menus
 * A barge-load of documentation updates
@@ -40,5 +42,6 @@ This version sports the following updates over _hnb_:
 * Behind the scenes changes to prepare for UTF-8 support.
 
 **1.9.19**:
+
 The fork from _hnb_ 1.9.18pre7.
 This version runs on 64-bit computers and fixes a minor bug that caused other outliners to reject _hnb_'s OPML export.

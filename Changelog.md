@@ -1,3 +1,10 @@
+**1.11.0**
+* Portability enhancements:
+  * wrote custom code for ~/ expansion since glob() doesn't support GLOB_TILDE on all systems
+  * changed escdelay variable to a CLI command, does not require changes to `.tinesrc`
+  * Tines *should* now compile and run on Cygwin
+* OPML 1.0 metadata (&lt;head> elements) are now preserved and (except for window positioning) fully supported
+
 **1.10.1**
 * Bug fix: changed `$pid` definition to a string so it can be used in macros
 * Increased menu entry count from 24 to 30

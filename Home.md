@@ -1,6 +1,6 @@
 # Introduction
 
-Tines is an outliner, a planner, an organizer, and a notebook. The user interface is very flexible and easy to customize. It is based on the old _hnb_ (hierarchical notebook) software, originally written and maintained by Øyvind Koläs. Larry Kollar (lkollar@gmail.com) currently maintains Tines. The current version is **1.10.1**.
+Tines is an outliner, a planner, an organizer, and a notebook. The user interface is very flexible and easy to customize. It is based on the old _hnb_ (hierarchical notebook) software, originally written and maintained by Øyvind Koläs. Larry Kollar (lkollar@gmail.com) currently maintains Tines. The current version is **1.11.0**.
 
 You can use Tines for:
 
@@ -155,17 +155,17 @@ See the [[Changelog]] for things have have already been changed or fixed.
 * new command: `stop` (put the process in the background) (_complete_ in 1.10)
 * move `tutorial.inc`, etc. into /usr/local/share/tines (_complete_ in 1.10)
 * new command: `insert_above` (insert new node above current) (we have a working substitute for now, using key bindings - use **Ctrl-B** to insert above)
+* improved OPML support (preserving &lt;head> elements) (_complete_ in 1.11.0)
+* alternate rc file for OPML (for anyone who doesn't want to wait for 2.0) (_complete_)
 * Test cases (In progress)
 * automated test suite
 * UTF-8 friendly
-* improved OPML support (preserving &lt;head> elements, map _hnb_ attributes to OPML `type` attribute)
 * new commands: `add_int` and `add_str` for user-defined variables
 * modify `att_list` to add an option for showing _only_ attributes (not text)
 * new command: `menu_toggle` to toggle boolean variables
 * implement mouse support in curses
 * packages (OSX, deb, rpm)
 * new commands: `alert` (dialog box with OK button), `choice` (dialog box with two buttons), `querybox` (similar to `query` but using a text entry dialog)
-* alternate rc file for OPML (for anyone who doesn't want to wait for 2.0) (_complete_ but in the dev branch for now)
 * **--sharedir=**_dir_ option to override compiled default
 * fix ASCII export to actually support `ascii_margin` variable
 

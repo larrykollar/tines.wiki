@@ -166,6 +166,7 @@ See the [[Changelog]] for things have have already been changed or fixed.
 * implement mouse support in curses
 * packages (OSX, deb, rpm)
 * new commands: `alert` (dialog box with OK button), `choice` (dialog box with two buttons), `querybox` (similar to `query` but using a text entry dialog)
+* new command: `menu_toggle` (toggle a variable and change the menu text to reflect current state)
 * **--sharedir=**_dir_ option to override compiled default
 * fix ASCII export to actually support `ascii_margin` variable
 

@@ -21,6 +21,7 @@ Locate the following lines and change the `1` to `0` on each line:
 
 * To create an entry below the current entry (in the same level), press the **Insert** or **^O** (Ctrl+O) key.
 * To create an entry above the current entry (in the same level), press the **^B** (Ctrl+B) key. (**works only with the new `.tinesrc` file**)
+* To create an entry at the bottom of the current level, just start typing. If your initial characters match an existing entry in the current level, that entry is selected until your new entry becomes unique.
 * To create an child entry if none exist, press the right arrow key.
 
 To delete an entry, press **Del**. If the entry has child entries, Tines prompts for confirmation before deleting.

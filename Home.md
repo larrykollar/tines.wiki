@@ -126,7 +126,7 @@ Write a nice review, if you like.
 
 Amazon: http://amazon.com/author/larrykollar  
 Smashwords: https://www.smashwords.com/profile/view/lkollar  
-My blog (links to all stores): http://farmanor.blogspot.com/p/my-ebooks.html
+My blog (links to all stores): http://books.larrykollar.com/
 
 ## Roadmap
 

@@ -1,3 +1,6 @@
+**1.11.1**
+* Bug fix: renaming glitch on my part broke PageUp/PageDown functionality. (Issue #8)
+
 **1.11.0**
 * Portability enhancements:
   * wrote custom code for ~/ expansion since glob() doesn't support GLOB_TILDE on all systems
